@@ -17,7 +17,7 @@
   "devDependencies": {
     "@postbench/engine": "workspace:*",
     "@postbench/web": "workspace:*",
-    "electron": "33",
+    "electron": "42",
     "electron-builder": "25",
     "esbuild": "^0.28.2",
     "@playwright/test": "^1.49.1",
