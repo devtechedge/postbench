@@ -11,9 +11,9 @@
     "e2e": "pnpm --filter @postbench/web run e2e"
   },
   "devDependencies": {
-    "turbo": "^2.3.3",
+    "turbo": "^2.11.17",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8",
-    "@types/node": "^22.10.0"
+    "@types/node": "^22.20.8"
   }
 }
