@@ -47,7 +47,7 @@ jobs:
         run: |
           node packages/echo/dist/cli.js 5555 &
           ECHO_URL=http://127.0.0.1:5555 pnpm --filter @postbench/web run e2e
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: playwright-report
@@ -69,7 +69,7 @@ jobs:
         run: xvfb-run -a pnpm --filter @postbench/desktop run smoke
       - name: Package AppImage and zip
         run: pnpm --filter @postbench/desktop exec electron-builder --linux AppImage zip --publish never
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: postbench-linux
           path: |
