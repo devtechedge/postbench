@@ -20,7 +20,7 @@
     "electron": "33",
     "electron-builder": "25",
     "esbuild": "^0.28.2",
-    "@playwright/test": "^1.49.1",
+    "@playwright/test": "^1.66.1",
     "@postbench/echo": "workspace:*"
   },
   "build": {
